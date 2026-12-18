@@ -1,0 +1,11 @@
+# Changes to the build, CI and release supply chain need a code owner review.
+# Enforced by the "main" branch ruleset (.github/rulesets/main.json).
+
+/.github/                 @Tosta-Mista @pascallibenzi @fabricev
+/.goreleaser.yml          @Tosta-Mista @pascallibenzi @fabricev
+/Dockerfile               @Tosta-Mista @pascallibenzi @fabricev
+/Makefile                 @Tosta-Mista @pascallibenzi @fabricev
+/.golangci.yml            @Tosta-Mista @pascallibenzi @fabricev
+/.pre-commit-config.yaml  @Tosta-Mista @pascallibenzi @fabricev
+/go.mod                   @Tosta-Mista @pascallibenzi @fabricev
+/go.sum                   @Tosta-Mista @pascallibenzi @fabricev
